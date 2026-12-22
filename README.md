@@ -24,7 +24,7 @@ Full rules, tie-breaks and a worked example: [docs/SCORING.md](docs/SCORING.md).
 ## Run locally
 
 ```bash
-git clone https://github.com/TechieTripathi/sst-srhu-sih.git && cd sst-srhu-sih
+git clone https://github.com/srhu-events/sst-srhu-sih.git && cd sst-srhu-sih
 python -m venv venv && source venv/bin/activate      # Windows: venv\Scripts\activate
 pip install -r requirements.txt
 cp .env.example .env                                 # fill in MONGO_URI, SECRET_KEY, SMTP_*
